@@ -1,0 +1,14 @@
+time,command,solution_sha,outcome
+2026-12-09T18:04:17+07:00,check,e54125578863,error: UnicodeEncodeError: 'charmap' codec can't encode characters in position 4-5: character maps to <undefined>
+2026-12-09T18:04:43+07:00,predict A,e54125578863,ok
+2026-12-09T18:05:39+07:00,A,e54125578863,ok; lần 1; chọn σa 4 · σR×2
+2026-12-09T18:05:50+07:00,predict B,e54125578863,ok
+2026-12-09T18:07:35+07:00,B,e54125578863,ok; lần 1; chọn + ByteTrack 2 tầng
+2026-12-09T18:07:46+07:00,predict C,e54125578863,ok
+2026-12-09T18:08:37+07:00,C,e54125578863,ok; lần 1; chọn n_init 1 · max_age 10
+2026-12-09T18:08:56+07:00,diagnose tuning,e54125578863,ok; cấu hình C
+2026-12-09T18:09:18+07:00,predict D,e54125578863,ok
+2026-12-09T18:09:51+07:00,D,e54125578863,ok; tuning; oru
+2026-12-09T18:10:26+07:00,D,e54125578863,ok; tuning; oru-age40
+2026-12-09T18:11:01+07:00,D --final,e54125578863,ok; oru
+2026-12-09T18:12:51+07:00,view tuning0,e54125578863,ok
